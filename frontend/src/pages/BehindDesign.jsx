@@ -42,13 +42,6 @@ function BehindDesign() {
       </section>
       
       <div className="comingSoonContent">
-        <h2>Case Study Coming Soon!</h2>
-          <p>
-            I'm currently working on this project page.
-            <br/>
-            Check back soon!
-          </p>
-
           <Link to="/" className="resumeButton">
             ← Back to Home
           </Link>
