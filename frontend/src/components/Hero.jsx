@@ -13,7 +13,7 @@ function Hero() {
       />
       <div className="heroContent">
         <h1>Hi, I’m Angelica Hanley!</h1>
-        <p>I’m a Computer Science graduate from the University of Florida, now pursuing a Master’s in Mass Communication with a concentration in Web Design. My interests include digital experience design, UI/UX design, and web development. I’m passionate about combining technology and creativity to create engaging, user-friendly digital experiences.</p>
+        <p>I’m a Computer Science graduate from the University of Florida, now pursuing a Master’s in Mass Communication with a concentration in Web Design. My interests include digital experience design, web development, and UI/UX design. I’m passionate about combining technology and creativity to create engaging, user-friendly digital experiences.</p>
         <div className="heroButtons">
             <Link to="/resume" className="resumeButton">Resume</Link>
             <div className="socialFiles">
