@@ -16,7 +16,7 @@ function Resume() {
           <img src={newGradFile} alt="new grad roles" className="fileImage"/>
         </div>
         <p className ="resumeHeroText">
-          I'm currently seeking opportunities in digital product design, web development, and UI/UX design. I'd love to connect and explore potential opportunities!
+          I'm currently seeking opportunities in digital experience design, web development, and UI/UX design. I'd love to connect and explore potential opportunities!
         </p>
       </div>
     </div> 
